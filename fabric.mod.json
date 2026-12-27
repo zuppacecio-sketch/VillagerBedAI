@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "villagerbedai",
+  "version": "${version}",
+  "name": "Villager Bed AI",
+  "description": "Fa tornare i villager al proprio letto ogni notte e cerca un nuovo letto se quello assegnato viene distrutto.",
+  "authors": ["OpenAI"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "it.openai.villagerbedai.VillagerBedAI"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
